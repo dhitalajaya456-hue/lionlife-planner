@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LionLife Planner</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            color: gold;
+        }
+        .box {
+            background: #222;
+            padding: 20px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            background: gold;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🦁 LionLife Planner</h1>
+<p>Your Daily Direction by Ajaya</p>
+
+<div class="box">
+    <h2>📅 Daily Focus</h2>
+    <button onclick="dailyPlan()">Get Today’s Plan</button>
+    <p id="daily"></p>
+</div>
+
+<div class="box">
+    <h2>💘 Dating Suggestion</h2>
+    <button onclick="datingIdea()">Get Idea</button>
+    <p id="dating"></p>
+</div>
+
+<div class="box">
+    <h2>💼 Business Idea</h2>
+    <button onclick="businessIdea()">Get Idea</button>
+    <p id="business"></p>
+</div>
+
+<script>
+function dailyPlan() {
+    const plans = [
+        "Wake up early. 30 min workout. Focus on income skill.",
+        "Avoid distraction. Build something online.",
+        "Learn one new skill today.",
+        "Call one person who inspires you."
+    ];
+    document.getElementById("daily").innerText =
+        plans[Math.floor(Math.random() * plans.length)];
+}
+
+function datingIdea() {
+    const ideas = [
+        "Coffee + deep conversation about dreams.",
+        "Evening walk and future talk.",
+        "Cook something together.",
+        "Temple visit + peaceful discussion."
+    ];
+    document.getElementById("dating").innerText =
+        ideas[Math.floor(Math.random() * ideas.length)];
+}
+
+function businessIdea() {
+    const ideas = [
+        "Start Instagram motivation page.",
+        "Sell digital planners.",
+        "Create local service agency.",
+        "Start YouTube Shorts on mindset."
+    ];
+    document.getElementById("business").innerText =
+        ideas[Math.floor(Math.random() * ideas.length)];
+}
+</script>
+
+</body>
+</html>
